@@ -1,4 +1,4 @@
-// Color and size presets for shoumei-poc.
+// Color and size presets for shomei-photo.
 // All sizes assume 300 DPI for print quality (1 mm = 11.811 px).
 
 export interface ColorPreset {

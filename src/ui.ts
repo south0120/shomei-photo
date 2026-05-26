@@ -1,12 +1,12 @@
-// Minimal DOM helpers for shoumei-poc (no framework, vanilla TS).
+// Minimal DOM helpers for shomei-photo (no framework, vanilla TS).
 
 import { COLOR_PRESETS, SIZE_PRESETS, type SizePreset } from './presets';
 
 export function renderShell(root: HTMLElement) {
   root.innerHTML = `
     <header class="app-header">
-      <h1>Shoumei Photo POC</h1>
-      <p class="tagline">ブラウザ完結・サーバー送信ゼロの証明写真メーカー (技術検証 MVP)</p>
+      <h1>Shomei Photo</h1>
+      <p class="tagline">ブラウザ完結・サーバー送信ゼロの証明写真メーカー</p>
     </header>
 
     <main class="app-main">

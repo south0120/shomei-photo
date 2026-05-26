@@ -1,6 +1,8 @@
-# Shoumei Photo POC
+# Shomei Photo
 
-ブラウザ完結・サーバー送信ゼロの証明写真メーカー (技術検証 MVP)。
+ブラウザ完結・サーバー送信ゼロの証明写真メーカー。
+
+[![Deploy with Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-orange)](https://pages.cloudflare.com/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 ## 何をしているか
 
@@ -31,7 +33,7 @@ npm run preview  # 本番ビルドをローカル確認
 
 ### Option A: wrangler CLI
 ```bash
-npx wrangler pages deploy dist --project-name shoumei-poc
+npx wrangler pages deploy dist --project-name shomei-photo
 ```
 (Cloudflare アカウントの API token 必要)
 
